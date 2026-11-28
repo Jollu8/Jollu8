@@ -1,16 +1,9 @@
-# Jollu
+# Jollu Emiluulu
 
 Mostly C++. Mostly Linux.
 
-Networking, protocol stacks, packet processing and the occasional problem that only reproduces under load.
-
-Currently somewhere around 5G NR L2.
+I work on the 5G NR Layer 2 stack at Yadro, integrating network components and debugging how they interact on Linux. Previously, I developed multimedia clients at TrueConf and worked with JNI and WebRTC.
 
 I prefer understanding what happens between the syscall and the wire.
 
----
-
-`C++` `Linux` `C` `Python` `CMake` `Bazel` `GDB`
-
-[blog](https://jollu8.github.io) · [telegram](https://t.me/jollu8) · [mail](mailto:zholu8@gmail.com)
-
+[Portfolio and work experience](https://jollu8.github.io/about/?lang=en) · [Engineering notes](https://jollu8.github.io/archive/) · [Telegram](https://t.me/jollu8) · [Email](mailto:zholu8@gmail.com)
