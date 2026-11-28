@@ -2,7 +2,7 @@
 
 Mostly C++. Mostly Linux.
 
-I work on 5G NR Layer 2 in C++, integrating and debugging network components on Linux. My multimedia work has involved JNI and WebRTC.
+I work on 5G NR Layer 2 in C++, integrating and debugging network components on Linux.
 
 I prefer understanding what happens between the syscall and the wire.
 
